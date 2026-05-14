@@ -1,6 +1,7 @@
 ARG UPSTREAM_VERSION
+ARG VALIDATOR_BASE_IMAGE=statusim/nimbus-validator-client
 
-FROM statusim/nimbus-validator-client:multiarch-${UPSTREAM_VERSION}
+FROM ${VALIDATOR_BASE_IMAGE}:multiarch-${UPSTREAM_VERSION}
 
 ARG NETWORK
 ARG STAKER_SCRIPTS_VERSION
